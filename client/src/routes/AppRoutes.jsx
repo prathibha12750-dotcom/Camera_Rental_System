@@ -663,6 +663,22 @@ const AppRoutes = () => {
                   path="/admin/photographer-applications"
                   element={<AdminPhotographerApplications />}
                 />
+                
+                {/* Admin Photographer Subscription Management */}
+
+                <Route
+                  path="/admin/photographer-subscriptions"
+                  element={<PhotographerSubscriptionManagement />}
+                />
+
+                <Route
+                  path="/admin/subscription-payments"
+                  element={
+                    <PhotographerSubscriptionManagement
+                      initialTab="verification"
+                    />
+                  }
+                />
 
                 {/* Equipment Management */}
 

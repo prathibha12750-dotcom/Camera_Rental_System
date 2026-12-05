@@ -129,6 +129,16 @@ const navigationByRole = {
       icon: "users",
     },
     {
+      label: "Photographer Applications",
+      to: "/admin/photographer-applications",
+      icon: "photographer-applications",
+    },
+    {
+      label: "Subscription Management",
+      to: "/admin/photographer-subscriptions",
+      icon: "photographer-subscriptions",
+    },
+    {
       label: "Categories",
       to: "/admin/categories",
       icon: "categories",

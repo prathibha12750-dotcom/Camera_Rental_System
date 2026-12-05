@@ -107,42 +107,6 @@ const heroSlides = [
 
 
 // ==========================================
-// DISCOVERY CATEGORIES
-// ==========================================
-
-const categories = [
-  {
-    title: "Cameras",
-    text:
-      "Discover DSLR, mirrorless and video camera options available through the system.",
-    image: cameraImage,
-  },
-
-  {
-    title: "Lenses",
-    text:
-      "Explore lens options suitable for portraits, events, productions and creative work.",
-    image: lensImage,
-  },
-
-  {
-    title: "Studio Gear",
-    text:
-      "Discover lighting and supporting equipment for studio and location photography.",
-    image: studioImage,
-  },
-
-  {
-    title: "Photographers",
-    text:
-      "Discover professional photographers and learn about the photography services available.",
-    image: photographerImage,
-    link: "/photographers",
-  },
-];
-
-
-// ==========================================
 // HOME PAGE
 // ==========================================
 
@@ -257,8 +221,6 @@ const Home = () => {
     // PURPOSE: Allow customers to switch between
     // New Arrivals, Most Rented, and Featured Gear.
     // ==========================================
-
-    const [activeEquipmentTab, setActiveEquipmentTab] = useState("new");
 
     // END MODIFICATION: Rental Equipment Collection Tabs by Thasindu
 
@@ -1411,39 +1373,12 @@ const Home = () => {
             modern underline navigation aligned with the
             rental equipment section.
         ========================================== */}
-
+        
         <div className="mb-10 border-b border-gray-200">
-          <div className="flex flex-wrap items-center gap-6 sm:gap-10">
-
-            {[
-              { id: "new", label: "New Arrivals", enabled: true },
-              
-              { id: "offers", label: "Special Offers", enabled: false },
-            ].map((tab) => (
-              <button
-                key={tab.id}
-                type="button"
-                disabled={!tab.enabled}
-                onClick={() => setActiveEquipmentTab(tab.id)}
-                title={tab.enabled ? tab.label : "Coming soon"}
-                className={`relative border-b-[3px] pb-4 pt-2 text-sm font-semibold transition-colors sm:text-base ${
-                  activeEquipmentTab === tab.id
-                    ? "border-orange-600 text-orange-600"
-                    : tab.enabled
-                      ? "border-transparent text-gray-600 hover:text-orange-600"
-                      : "cursor-not-allowed border-transparent text-gray-400"
-                }`}
-              >
-                {tab.label}
-
-                {!tab.enabled && (
-                  <span className="ml-2 text-xs font-normal text-gray-400">
-                    Soon
-                  </span>
-                )}
-              </button>
-            ))}
-
+          <div className="flex items-center">
+            <h3 className="border-b-[3px] border-orange-600 pb-4 pt-2 text-sm font-semibold text-orange-600 sm:text-base">
+              New Arrivals
+            </h3>
           </div>
         </div>
 

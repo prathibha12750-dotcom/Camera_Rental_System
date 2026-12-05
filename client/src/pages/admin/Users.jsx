@@ -547,7 +547,9 @@ const Users = () => {
             </h1>
 
             <p className="mt-2 text-gray-600">
-              Manage customers, photographers and staff accounts.
+              {isAdmin
+                ? "Manage customers, photographers and staff accounts."
+                : "Manage customers and photographer accounts."}
             </p>
           </div>
         </div>

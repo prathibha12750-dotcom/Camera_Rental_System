@@ -406,10 +406,16 @@ const AdminHome = () => {
         icon: "U",
       },
       {
-        title: "Applications",
-        description: "Photographer applications",
+        title: "Photographer Applications",
+        description: "Review photographer applications",
         path: "/admin/photographer-applications",
         icon: "P",
+      },
+      {
+        title: "Subscription Management",
+        description: "Manage subscriptions and verify payments",
+        path: "/admin/photographer-subscriptions",
+        icon: "S",
       },
       {
         title: "Equipment",
